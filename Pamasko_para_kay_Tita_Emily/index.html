@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en-PH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#103c2d">
+  <meta name="description" content="A little Christmas surprise para kay Tita Emily!">
+  <title>Merry Christmas, Tita Emily! 🎄</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">✳</span><span>CHRISTMAS MAIL</span></div>
+      <button class="music" id="musicButton" type="button" aria-pressed="false"><span class="music-icon" aria-hidden="true">♫</span><span id="musicLabel">Play music</span></button>
+    </header>
+    <section class="card" aria-labelledby="greeting">
+      <div class="garland" aria-hidden="true"></div>
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="stamp"><span>✦</span> SPECIAL DELIVERY <span>✦</span></div>
+          <p class="salutation">To my dearest Tita Emily,</p>
+          <h1 id="greeting">Merry<br><em>Christmas!</em></h1>
+          <p class="subtitle">May special delivery po ako sa inyo.<br class="desktop-break"> No shipping fee. May konting lambing lang. 😌</p>
+          <button id="openLetter" class="primary" type="button" aria-expanded="false" aria-controls="letter">Open my Christmas letter <span aria-hidden="true">↗</span></button>
+          <p class="tiny"><span aria-hidden="true">♡</span> With love, hindi po scam HAHAHA</p>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="stage-glow"></div>
+          <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✦</span><span class="spark spark-four">✧</span>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="moon"></div>
+          <div class="tree tree-left"><i></i><i></i><i></i><b></b></div>
+          <div class="tree tree-right"><i></i><i></i><i></i><b></b></div>
+          <div class="ground"><span></span></div>
+          <div class="gift gift-one"><i></i></div><div class="gift gift-two"><i></i></div>
+          <div class="santa">
+            <div class="legs"><div class="leg leg-l"><span></span></div><div class="leg leg-r"><span></span></div></div>
+            <div class="body">
+              <div class="arm arm-l"><span class="mitten"></span></div>
+              <div class="arm arm-r"><span class="mitten"></span></div>
+              <div class="coat"><span class="coat-trim"></span><span class="belt"></span><span class="buckle"></span><span class="coat-hem"></span></div>
+              <div class="head">
+                <span class="ear ear-l"></span><span class="ear ear-r"></span>
+                <div class="beard"></div><div class="face"></div>
+                <span class="eye eye-l"></span><span class="eye eye-r"></span>
+                <span class="cheek cheek-l"></span><span class="cheek cheek-r"></span>
+                <span class="nose"></span><span class="mouth"></span>
+                <span class="stache stache-l"></span><span class="stache stache-r"></span>
+                <span class="hat"></span><span class="hat-trim"></span><span class="pom"></span>
+              </div>
+            </div>
+          </div>
+          <div class="dance-note note-a">♫</div><div class="dance-note note-b">♪</div>
+          <div class="scene-caption">SANTA'S PAMASKO DANCE <span>✴</span></div>
+        </div>
+      </div>
+      <div class="letter-area" id="letter" hidden>
+        <div class="letter-paper">
+          <div class="letter-top"><span>DEAR TITA EMILY,</span><span aria-hidden="true">❋</span></div>
+          <h2>Sorry po, Tita. 🥹</h2>
+          <p>Sorry po kung napagalit ko kayo at sa mga nagawa kong nakasama ng loob ninyo. Hindi ko po intention na ma-upset kayo. Alam ko po na may pagkukulang din ako, and I'll do better po.</p>
+          <p>Sana okay na po tayo. I hope you have a Merry Christmas filled with happiness, good health, at maraming blessings. Thank you po for everything!</p>
+          <p class="signature">Love, <span>ang inyong pamangkin</span> ♡</p>
+          <div class="postscript">
+            <p><strong>P.S.</strong> May isa pa po akong sasabihin…</p>
+            <button id="openGift" class="secondary" type="button" aria-expanded="false" aria-controls="giftMessage">Buksan ang P.S. <span aria-hidden="true">🎁</span></button>
+            <div id="giftMessage" class="gift-message" hidden>
+              <span class="gift-emoji" aria-hidden="true">🎁</span>
+              <h3>Namamasko po! HAHAHA</h3>
+              <p>Digital na po ang pamasko request natin, Tita. Techy na tayo ngayon! 😂</p>
+              <p class="warm-note">Pero joke aside, kahit walang pamasko, okay lang po talaga. Ang importante, okay na tayo. Merry Christmas po ulit! ❤️</p>
+              <button type="button" class="confetti-button" id="celebrate">More Christmas magic ✨</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="card-footer"><span>✶</span><span>Maligayang Pasko po!</span><span>✶</span></footer>
+    </section>
+    <p class="footer">Made with love, Christmas spirit, at konting kapal ng mukha. <span>♡</span></p>
+  </main>
+  <audio id="christmasMusic" preload="auto" loop src="assets/christmas-bells.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
